@@ -1,0 +1,28 @@
+/* Building feature. Works on the dark (espresso) hero of the first design.
+   Link it in the layout, or paste into home.css. */
+:root { --lamp: #fbe3ae; --lamp-dim: #cdb27f; }
+
+.building { position: relative; max-width: 460px; margin-inline: auto; width: 100%; }
+.building-svg { width: 100%; height: auto; overflow: visible; }
+.b-side { fill: #3a2a22; }
+.b-roof { fill: #241913; }
+.b-wall { fill: #7a5a47; }
+.b-door { fill: #241913; }
+.b-ground { fill: #241913; }
+.b-window { cursor: pointer; outline: none; }
+.b-pane { fill: #241913; stroke: #2f211b; stroke-width: 3; transition: fill 0.5s; }
+.b-bar { stroke: #2f211b; stroke-width: 3; fill: none; }
+.b-hit { fill: transparent; }
+.b-window.is-lit .b-pane { fill: var(--lamp-dim); }
+.b-window.is-active .b-pane, .b-window:hover .b-pane { fill: var(--lamp); }
+.b-window.is-active .b-pane { stroke: #f3ebe1; stroke-width: 4; }
+.b-window:focus-visible .b-pane { stroke: #6f8ba3; stroke-width: 6; }
+
+/* Caption: no box, just a fine line, to stay elegant on the dark hero */
+.building-caption { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(243, 235, 225, 0.25); min-height: 120px; color: #f3ebe1; }
+.caption-hint { font-size: 0.9rem; opacity: 0.7; }
+.caption-title { font-size: 1.5rem; font-weight: 600; }
+.caption-text { margin-top: 6px; opacity: 0.8; }
+.caption-link { display: inline-block; margin-top: 10px; color: #c2a68f; }
+.building-caption:not(.has-pick) .caption-title, .building-caption:not(.has-pick) .caption-text, .building-caption:not(.has-pick) .caption-link { display: none; }
+.building-caption.has-pick .caption-hint { display: none; }

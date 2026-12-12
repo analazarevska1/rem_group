@@ -1,0 +1,28 @@
+/* Design tokens: palette H (mocha and dusty blue). Change colors here only. */
+:root {
+    --espresso: #2f211b;
+    --espresso-deep: #241913;
+    --espresso-2: #3a2a22;
+    --mocha: #7a5a47;
+    --latte: #c2a68f;
+    --cream: #f3ebe1;
+    --cream-2: #ebdfd0;
+    --paper: #fbf7f1;
+    --blue: #6f8ba3;
+    --blue-deep: #4f6b84;
+    --blue-soft: #dce5ec;
+
+    --text: #2f211b;
+    --text-muted: #6b5a50;
+    --line: rgba(47, 33, 27, 0.14);
+    --line-light: rgba(243, 235, 225, 0.18);
+
+    --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+    --font-sans: "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+    --radius: 18px;
+    --radius-sm: 12px;
+    --container: 1200px;
+    --header-h: 76px;
+    --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
